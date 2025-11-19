@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.3s;
+}
+
+:root {
+    --bg: #f2f2f2;
+    --card: #ffffff;
+    --text: #222;
+    --primary: #6a5acd;
+}
+
+.dark {
+    --bg: #121212;
+    --card: #1f1f1f;
+    --text: #e6e6e6;
+    --primary: #8a7bff;
+}
+
+.container {
+    width: 40%;
+    margin: 60px auto;
+    background: var(--card);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 26px;
+    color: var(--primary);
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    background: #eaeaea;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.dark .input-group {
+    background: #2e2e2e;
+}
+
+.icon {
+    margin-right: 10px;
+    color: var(--primary);
+}
+
+input, textarea {
+    border: none;
+    background: none;
+    width: 100%;
+    outline: none;
+    color: var(--text);
+}
+
+textarea {
+    resize: none;
+    height: 70px;
+}
+
+.gender-label {
+    margin-top: 10px;
+    font-weight: bold;
+    display: block;
+}
+
+.gender-box {
+    display: flex;
+    gap: 20px;
+    margin: 10px 0 20px 0;
+}
+
+.gender-box label {
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn {
+    width: 100%;
+    background: var(--primary);
+    color: #fff;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn:hover {
+    background: #5143b0;
+}
+
+/* Dark Mode Toggle Button */
+.theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+}
+
+.theme-toggle span {
+    font-size: 30px;
+    color: var(--primary);
+}
